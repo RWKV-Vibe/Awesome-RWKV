@@ -402,6 +402,7 @@ RWKV agent runtimes, desktop clients, retrieval/coding agents, and multi-agent r
 | RWKV-7 × sglang | [![Star](https://img.shields.io/github/stars/Hakureirm/rwkv-sglang.svg?style=social&label=Star)](https://github.com/Hakureirm/rwkv-sglang) |  | An inference serving implementation integrating RWKV-7 with SGLang, with recurrent-state inference, INT8/INT4 quantization, OpenAI-compatible serving, and recorded benchmark comparisons against a reference implementation. |
 | vllm-rwkv | [![Star](https://img.shields.io/github/stars/123123213weqw/vllm-rwkv.svg?style=social&label=Star)](https://github.com/123123213weqw/vllm-rwkv) |  | A vLLM distribution integrating native RWKV-7 recurrent-state scheduling and Albatross-derived CUDA kernels, with dynamic state management, batching, and OpenAI-compatible serving. |
 | HTMLNLM | [![Star](https://img.shields.io/github/stars/ConsciousNode/HTMLNLM.svg?style=social&label=Star)](https://github.com/ConsciousNode/HTMLNLM) |  | A single-file, browser-based neural language model runtime built on RWKV-v7, supporting model training and inference in a web page without a separate server or Python environment. |
+| rwkv8-rk3588-npu | [![Star](https://img.shields.io/github/stars/zhaoyilun/rwkv8-rk3588-npu.svg?style=social&label=Star)](https://github.com/zhaoyilun/rwkv8-rk3588-npu) |  | Standalone C++17 CPU + 3-core NPU (RKNPU2) inference engine for RWKV-8 ("Heron" DeepEmbed) on Rockchip RK3588 — 51.8-53.7 tok/s decode, 376 MB RSS. |
 
 ---
 

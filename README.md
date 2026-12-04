@@ -398,6 +398,7 @@
 | RWKV-7 × sglang | [![Star](https://img.shields.io/github/stars/Hakureirm/rwkv-sglang.svg?style=social&label=Star)](https://github.com/Hakureirm/rwkv-sglang) |  | 将 RWKV-7 接入 SGLang 的推理服务实现，支持循环状态推理、INT8/INT4 量化及 OpenAI 兼容服务，并提供基准与参考实现对照记录。 |
 | vllm-rwkv | [![Star](https://img.shields.io/github/stars/123123213weqw/vllm-rwkv.svg?style=social&label=Star)](https://github.com/123123213weqw/vllm-rwkv) |  | 集成原生 RWKV-7 循环状态调度与 Albatross 派生 CUDA 算子的 vLLM 发行版，提供动态状态管理、批处理和 OpenAI 兼容服务。 |
 | HTMLNLM | [![Star](https://img.shields.io/github/stars/ConsciousNode/HTMLNLM.svg?style=social&label=Star)](https://github.com/ConsciousNode/HTMLNLM) |  | 单文件浏览器端神经语言模型运行时，基于 RWKV-v7 架构，在网页中提供模型训练与推理，无需独立服务器或 Python 环境。 |
+| rwkv8-rk3588-npu | [![Star](https://img.shields.io/github/stars/zhaoyilun/rwkv8-rk3588-npu.svg?style=social&label=Star)](https://github.com/zhaoyilun/rwkv8-rk3588-npu) |  | 面向 RK3588 的独立 C++17 CPU + 三核 NPU（RKNPU2）推理引擎，运行 RWKV-8（"Heron" DeepEmbed），板端实测 51.8-53.7 tok/s、常驻 376 MB。 |
 
 ---
 
